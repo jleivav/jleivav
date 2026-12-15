@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Joaquín 👋
 
-<!--
-**jleivav/jleivav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Matcha-green pixel-art terminal with Luffy, my Yorkie, as its resident debugging buddy](assets/luffy-terminal.png)
 
-Here are some ideas to get you started:
+I'm a Computer Engineering student at Universidad Andrés Bello in Santiago, Chile. I like building Python tools that make repetitive work easier, exploring messy datasets, and testing what happens when a model meets real inputs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Selected projects
+
+- **[Canvas Backup CLI](https://github.com/jleivav/canvas-backup-cli)** · A Python command-line tool that archives Canvas submissions, feedback, and metadata locally. It skips files that are already backed up.
+- **[Premier League Market Value Model](https://github.com/jleivav/premier-league-market-value-model.)** · A pandas pipeline that merges player appearances and valuations into a player-level dataset, with a date cutoff to keep future information out.
+- **[Entre Acordes](https://github.com/jleivav/proyecto2_IA)** · A team-built rock and metal chatbot that answers questions from a curated music catalog using Python, SQLite, Prolog, and Gemini.
+
+**Tools I work with:** Python · SQL · pandas · Git
+
+<sub>Office soundtrack: Opeth. Debugging buddy: Luffy.</sub>
